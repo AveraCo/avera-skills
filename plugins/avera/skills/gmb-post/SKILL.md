@@ -1,6 +1,6 @@
 ---
 name: gmb-post
-description: Writes Avera Co Google Business Profile posts with a CTA button, image choice and posting time, ready for a human to publish. Use when asked for a GMB post, GBP post, Google Business post, Google My Business update, Google listing post, or adapting Facebook copy for Google.
+description: "Writes Avera Co Google Business Profile posts with a CTA button, image choice and posting time, ready for a human to publish. Use when asked for a GMB post, GBP post, Google Business post, Google My Business update, Google listing post, or adapting Facebook copy for Google."
 metadata:
   version: 2.0.0
 ---

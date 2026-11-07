@@ -1,6 +1,6 @@
 ---
 name: content-asset-creator
-description: Builds branded, self-contained HTML content assets (reports, landing pages, comparison sheets, one-pagers) for Avera Co or its clients from structured content. Use when asked for a lead magnet, industry report, one-pager, comparison sheet, landing page asset, or printable PDF-ready page.
+description: "Builds branded, self-contained HTML content assets (reports, landing pages, comparison sheets, one-pagers) for Avera Co or its clients from structured content. Use when asked for a lead magnet, industry report, one-pager, comparison sheet, landing page asset, or printable PDF-ready page."
 metadata:
   version: 2.0.0
 ---

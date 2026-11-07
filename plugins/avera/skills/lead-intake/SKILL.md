@@ -1,6 +1,6 @@
 ---
 name: lead-intake
-description: Parses lead notification emails (Bizza, Formspree, website contact forms) into a structured lead summary with a suggested reply and next step. Use for "new lead", "parse this lead", "check for new leads", "Bizza lead", "Formspree submission" or "what leads came in".
+description: "Parses lead notification emails (Bizza, Formspree, website contact forms) into a structured lead summary with a suggested reply and next step. Use for \"new lead\", \"parse this lead\", \"check for new leads\", \"Bizza lead\", \"Formspree submission\" or \"what leads came in\"."
 ---
 
 # Lead Intake

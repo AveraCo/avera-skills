@@ -1,6 +1,6 @@
 ---
 name: content-brief-factory
-description: Produces detailed, differentiated SEO content briefs, one keyword or a batch of up to 50, using live SERP data, competing page analysis and real customer language. Use when asked to create content briefs, brief me on a keyword, batch briefs for a content calendar, or "what should we write about [topic]".
+description: "Produces detailed, differentiated SEO content briefs, one keyword or a batch of up to 50, using live SERP data, competing page analysis and real customer language. Use when asked to create content briefs, brief me on a keyword, batch briefs for a content calendar, or \"what should we write about [topic]\"."
 metadata:
   version: 2.0.0
 ---

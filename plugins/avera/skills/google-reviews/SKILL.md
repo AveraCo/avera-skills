@@ -1,6 +1,6 @@
 ---
 name: google-reviews
-description: Drafts short, on-brand owner replies to Google Business Profile reviews for Avera Co or a client, and flags reviews that need Brayden or Gemma to handle personally. Use when asked to reply to a Google review, draft review responses, handle a bad review, or work through unreplied reviews.
+description: "Drafts short, on-brand owner replies to Google Business Profile reviews for Avera Co or a client, and flags reviews that need Brayden or Gemma to handle personally. Use when asked to reply to a Google review, draft review responses, handle a bad review, or work through unreplied reviews."
 metadata:
   version: 2.0.0
 ---

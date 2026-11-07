@@ -1,6 +1,6 @@
 ---
 name: avera-skill-authoring
-description: Captures reusable Avera Co workflows as skills (personal first, then promoted to the team repo AveraCo/avera-skills). Use when asked to make, save, update or promote a skill, and proactively after finishing a multi-step task Avera is likely to need again.
+description: "Captures reusable Avera Co workflows as skills (personal first, then promoted to the team repo AveraCo/avera-skills). Use when asked to make, save, update or promote a skill, and proactively after finishing a multi-step task Avera is likely to need again."
 ---
 
 # Avera skill authoring

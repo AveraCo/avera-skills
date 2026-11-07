@@ -1,6 +1,6 @@
 ---
 name: task-review
-description: Reviews a task list against Avera Co's current goals to kill drift and flag misaligned, stale, duplicate, blocked or overdue work. Use when asked to "review my tasks", "what should I drop", "audit the task list", "what's stale" or "are we working on the right things".
+description: "Reviews a task list against Avera Co's current goals to kill drift and flag misaligned, stale, duplicate, blocked or overdue work. Use when asked to \"review my tasks\", \"what should I drop\", \"audit the task list\", \"what's stale\" or \"are we working on the right things\"."
 metadata:
   version: 2.0.0
 ---

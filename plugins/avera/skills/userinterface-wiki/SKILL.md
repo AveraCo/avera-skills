@@ -1,6 +1,6 @@
 ---
 name: userinterface-wiki
-description: UI/UX best-practice rules for web interfaces, with code examples. Use when building or reviewing animations, CSS, typography, UX patterns, prefetching, audio feedback or icons, or when asked "review this UI", "is this animation right", or "check this against UX best practice".
+description: "UI/UX best-practice rules for web interfaces, with code examples. Use when building or reviewing animations, CSS, typography, UX patterns, prefetching, audio feedback or icons, or when asked \"review this UI\", \"is this animation right\", or \"check this against UX best practice\"."
 metadata:
   author: raphael-salaja
   license: MIT

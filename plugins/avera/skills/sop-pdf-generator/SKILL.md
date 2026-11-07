@@ -1,6 +1,6 @@
 ---
 name: sop-pdf-generator
-description: Converts a markdown Standard Operating Procedure into a branded Avera Co PDF with a dark cover page, accent-colour headings, styled tables and note boxes. Use for "brand this SOP", "SOP to PDF", "make a branded SOP", "create a PDF SOP for [person]" or "turn this markdown into a PDF".
+description: "Converts a markdown Standard Operating Procedure into a branded Avera Co PDF with a dark cover page, accent-colour headings, styled tables and note boxes. Use for \"brand this SOP\", \"SOP to PDF\", \"make a branded SOP\", \"create a PDF SOP for [person]\" or \"turn this markdown into a PDF\"."
 ---
 
 # SOP PDF Generator
@@ -70,7 +70,7 @@ Then print to PDF from any browser (A4, backgrounds on, no margins), or publish 
 ## Prerequisites
 
 - Python 3.10+
-- For PDF: `pip install playwright && playwright install chromium`
+- For PDF: Python with Playwright and Chromium already available. If they are missing, tell the user and produce the HTML version instead; do not install software without their go-ahead.
 - Internet access at render time (fonts load from Google Fonts)
 
 ## Troubleshooting

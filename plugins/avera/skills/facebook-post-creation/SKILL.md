@@ -1,6 +1,6 @@
 ---
 name: facebook-post-creation
-description: Writes on-brand Avera Co Facebook posts with image direction and a posting time, ready for a human to publish. Use when asked for a Facebook post, FB caption, social post, storytime post, reel caption, post variants, repurposing content for Facebook, or a QA check on a Facebook draft.
+description: "Writes on-brand Avera Co Facebook posts with image direction and a posting time, ready for a human to publish. Use when asked for a Facebook post, FB caption, social post, storytime post, reel caption, post variants, repurposing content for Facebook, or a QA check on a Facebook draft."
 metadata:
   version: 2.0.0
 ---

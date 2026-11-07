@@ -1,6 +1,6 @@
 ---
 name: seo
-description: Runs SEO analysis and writes SEO content briefs for Avera Co or client sites using DataForSEO data, with GEO (AI search) checks. Use when asked for keyword research, an SEO brief, ranking analysis, page optimisation, traffic insights, local SEO, or "why aren't we ranking".
+description: "Runs SEO analysis and writes SEO content briefs for Avera Co or client sites using DataForSEO data, with GEO (AI search) checks. Use when asked for keyword research, an SEO brief, ranking analysis, page optimisation, traffic insights, local SEO, or \"why aren't we ranking\"."
 metadata:
   version: 2.0.0
 ---

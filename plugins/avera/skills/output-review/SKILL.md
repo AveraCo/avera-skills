@@ -1,6 +1,6 @@
 ---
 name: output-review
-description: Pre-send quality check for any draft (email, proposal, social post, report, web copy) before it goes to a client, Brayden or Gemma. Use when asked to "review this before I send", "check this draft", "is this ready to send" or "quality check this".
+description: "Pre-send quality check for any draft (email, proposal, social post, report, web copy) before it goes to a client, Brayden or Gemma. Use when asked to \"review this before I send\", \"check this draft\", \"is this ready to send\" or \"quality check this\"."
 metadata:
   version: 2.0.0
 ---

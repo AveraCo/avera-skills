@@ -17,7 +17,7 @@ from datetime import datetime
 # ═════════════════════════════════════════════════════════════════════════════
 # Avera brand values: confirm against the Avera brand guide
 # Official Avera Co tokens v1.0 (see the avera-brand skill,
-# references/avera-tokens-v1.0.css). Onyx and White surfaces only; Green is for
+# references/avera-tokens-v1.0.md). Onyx and White surfaces only; Green is for
 # accents, rules and heading accents, never large fills. Override per run with
 # --brand-json if the tokens change.
 # ═════════════════════════════════════════════════════════════════════════════

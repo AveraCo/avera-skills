@@ -1,6 +1,6 @@
 ---
 name: seo-content-writer
-description: Writes a complete SEO page or article from a brief or keyword through a fixed pipeline (draft, quality gate, unslop, technical SEO package). Use when asked to write a page for a keyword, draft content from a brief, write a service page, blog post, landing page or glossary entry for SEO.
+description: "Writes a complete SEO page or article from a brief or keyword through a fixed pipeline (draft, quality gate, unslop, technical SEO package). Use when asked to write a page for a keyword, draft content from a brief, write a service page, blog post, landing page or glossary entry for SEO."
 metadata:
   version: 2.0.0
 ---

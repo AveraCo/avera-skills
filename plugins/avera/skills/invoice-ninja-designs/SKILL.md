@@ -1,6 +1,6 @@
 ---
 name: invoice-ninja-designs
-description: Guides Avera Co invoice and quote design in self-hosted Invoice Ninja: custom HTML/CSS designs, defaults, recurring invoice text, email and reminder copy, and Avera invoice terms. Use for "invoice design", "quote template", "edit the invoice email", "reminder emails" or "invoice terms".
+description: "Guides Avera Co invoice and quote design in self-hosted Invoice Ninja: custom HTML/CSS designs, defaults, recurring invoice text, email and reminder copy, and Avera invoice terms. Use for \"invoice design\", \"quote template\", \"edit the invoice email\", \"reminder emails\" or \"invoice terms\"."
 ---
 
 # Invoice Ninja Designs

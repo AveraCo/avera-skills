@@ -1,6 +1,6 @@
 ---
 name: unslop-writing
-description: Lists the phrases, words, structures and punctuation that make writing sound like default AI output, for blog posts, emails, SEO pages, social posts and website copy. Use whenever writing or editing Avera Co content, or when asked to unslop, humanise or tighten copy.
+description: "Lists the phrases, words, structures and punctuation that make writing sound like default AI output, for blog posts, emails, SEO pages, social posts and website copy. Use whenever writing or editing Avera Co content, or when asked to unslop, humanise or tighten copy."
 metadata:
   version: 2.0.0
   source: https://github.com/mshumer/unslop

@@ -1,7 +1,7 @@
 {
   "name": "avera",
-  "version": "0.4.1",
-  "description": "Avera Co's house skills: content and marketing, business operations, and review/quality checks, adapted from the Avera agent platform.",
+  "version": "0.5.0",
+  "description": "Avera Co's internal house skills for staff: brand, content and marketing, business operations, and review checks.",
   "author": {
     "name": "Avera Co"
   },
@@ -15,5 +15,6 @@
     "servicem8",
     "review"
   ],
-  "license": "LicenseRef-Proprietary"
+  "license": "LicenseRef-Proprietary",
+  "displayName": "Avera Co House Skills"
 }

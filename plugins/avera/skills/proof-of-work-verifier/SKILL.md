@@ -1,6 +1,6 @@
 ---
 name: proof-of-work-verifier
-description: Verifies a claim that work is done (a task, deployment, DNS or config change, fix) by checking the evidence actually supports it before it is reported as done. Use when asked "is this done", "verify this is finished", "check this was deployed" or "can I tell the client it's fixed".
+description: "Verifies a claim that work is done (a task, deployment, DNS or config change, fix) by checking the evidence actually supports it before it is reported as done. Use when asked \"is this done\", \"verify this is finished\", \"check this was deployed\" or \"can I tell the client it's fixed\"."
 metadata:
   version: 2.0.0
 ---
