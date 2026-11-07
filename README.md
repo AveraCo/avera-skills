@@ -12,7 +12,7 @@ Avera Co's house skills for Claude, packaged as one plugin (`avera`) inside a pl
 
 | Group | Skills |
 |---|---|
-| Brand & meta | avera-brand (palette, type, logo, voice; tokens in references/), avera-skill-authoring (capturing workflows as personal skills and promoting proven ones into this repo) |
+| Brand & meta | avera-brand (palette, type, logo, voice; tokens in references/), avera-company-brain (default shared memory: what to save, how, and what never to store), avera-skill-authoring (capturing workflows as personal skills and promoting proven ones into this repo) |
 | Content & marketing | monthly-content-calendar, facebook-post-creation, gmb-post, content-brief-factory, content-research, content-asset-creator, seo, seo-content-writer, google-reviews, stop-slop, unslop-writing |
 | Business ops | design-proposal, lead-intake, sop-pdf-generator, invoice-ninja-designs, invoice-ninja-knowledge, servicem8-knowledge |
 | Review & quality | output-review, proof-of-work-verifier, task-review, userinterface-wiki, people-lookup, people-updates |
