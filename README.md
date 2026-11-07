@@ -1,0 +1,29 @@
+# Avera Co skills
+
+Avera Co's house skills for Claude, packaged as one plugin (`avera`) inside a plugin marketplace.
+
+## Install
+
+**Whole team (Team/Enterprise plan):** an org owner adds this repo as the organisation's plugin marketplace, then sets the `avera` plugin to install by default (or required).
+
+**Individually:** in Claude, add a plugin marketplace from GitHub and enter `AveraCo/avera-skills`, then install `avera`. In Claude Code: `/plugin marketplace add AveraCo/avera-skills` then `/plugin install avera@avera-skills`.
+
+## What's in it
+
+| Group | Skills |
+|---|---|
+| Brand | avera-brand (palette, type, logo, voice; tokens in references/) |
+| Content & marketing | monthly-content-calendar, facebook-post-creation, gmb-post, content-brief-factory, content-research, content-asset-creator, seo, seo-content-writer, google-reviews, stop-slop, unslop-writing |
+| Business ops | design-proposal, lead-intake, sop-pdf-generator, invoice-ninja-designs, invoice-ninja-knowledge, servicem8-knowledge |
+| Review & quality | output-review, proof-of-work-verifier, task-review, userinterface-wiki, people-lookup, people-updates |
+
+Skills that need company context use the **Company brain** connector; others use Google Drive, Microsoft 365 and DataForSEO when connected. Nothing posts to Facebook, Google Business Profile, Invoice Ninja or ServiceM8 by itself: skills draft, and a person publishes or Claude drives the web UI through a browser.
+
+## Updating
+
+Edit a skill, bump `version` in `plugins/avera/.claude-plugin/plugin.json`, and push. Origin: adapted on 2026-11-07 from `Avera-Co/averaco-agent-platform` `skills/global/` (commit 5d8bc38) when the Hermes agents were retired.
+
+## Rules for skills in this repo
+
+- Avera Co branding only (see `avera-brand`). Tech on Demand colours, fonts and residential positioning are retired.
+- No credentials, tokens, account IDs or client personal data in skill files.

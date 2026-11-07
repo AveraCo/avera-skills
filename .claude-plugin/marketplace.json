@@ -1,0 +1,12 @@
+{
+  "name": "avera-skills",
+  "owner": { "name": "Avera Co" },
+  "metadata": { "description": "Avera Co's internal Claude plugins." },
+  "plugins": [
+    {
+      "name": "avera",
+      "source": "./plugins/avera",
+      "description": "Avera Co house skills: content and marketing, business ops, and review checks."
+    }
+  ]
+}

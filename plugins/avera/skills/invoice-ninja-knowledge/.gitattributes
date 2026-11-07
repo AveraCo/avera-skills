@@ -1,0 +1,2 @@
+# Preserve the authoritative upstream snapshot byte-for-byte.
+references/docs/** -whitespace
