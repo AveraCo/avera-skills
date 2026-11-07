@@ -1,9 +1,19 @@
 {
   "name": "avera",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Avera Co's house skills: content and marketing, business operations, and review/quality checks, adapted from the Avera agent platform.",
-  "author": { "name": "Avera Co" },
+  "author": {
+    "name": "Avera Co"
+  },
   "homepage": "https://averaco.com.au",
   "repository": "https://github.com/AveraCo/avera-skills",
-  "keywords": ["avera", "marketing", "content", "invoice-ninja", "servicem8", "review"]
+  "keywords": [
+    "avera",
+    "marketing",
+    "content",
+    "invoice-ninja",
+    "servicem8",
+    "review"
+  ],
+  "license": "LicenseRef-Proprietary"
 }
