@@ -1,17 +1,54 @@
 ---
 name: avera-skill-authoring
-description: Creates or updates Avera Co skills in the shared AveraCo/avera-skills repo so every staff member gets them. Use when asked to make a new skill, turn a workflow into a skill, save this as a skill, update or fix an Avera skill, or "add this to our skills repo".
+description: Captures reusable Avera Co workflows as skills (personal first, then promoted to the team repo AveraCo/avera-skills). Use when asked to make, save, update or promote a skill, and proactively after finishing a multi-step task Avera is likely to need again.
 ---
 
 # Avera skill authoring
 
-All Avera Co skills live in one place: the GitHub repo **AveraCo/avera-skills**, plugin `avera`, folder `plugins/avera/skills/<skill-name>/`. Staff get them by installing the `avera` plugin from that marketplace. Never save an Avera skill only to one person's account or a local folder; it must land in the repo.
+## Two tiers
+
+| Tier | Where it lives | Who sees it | Bar to get in |
+|---|---|---|---|
+| **Personal** | The user's own Claude skills (saved through the skill review card) | Only that person | Likely to be needed again; user accepts the card |
+| **Team** | AveraCo/avera-skills, plugin `avera` | All staff | Proven in use, meets the conventions below, PR merged by Brayden or Gemma |
+
+New workflows start personal. Team skills are promoted, not born, unless the user explicitly asks for a team skill straight away.
+
+## Proactive capture
+
+After finishing a task, offer a personal skill when all of these hold:
+- It took several steps, decisions or lookups that would have to be rediscovered next time.
+- It is likely to be needed again at Avera (a recurring client deliverable, a monthly/seasonal job, a setup that will repeat for the next client, a fix for a problem that will recur), even if it has only happened once.
+- No existing personal or team skill already covers it (check first; prefer updating).
+
+How to offer: one line at the end of the reply ("This will come up again for the next client; want me to save it as a skill?"), then draft it with the proposal card if they agree. Don't interrupt mid-task, don't offer for one-off or trivial tasks, and don't re-offer something the user declined. When updating an existing personal skill would do, propose the edit instead of a new skill.
+
+## Promotion path: personal to team
+
+Suggest promotion when a personal skill:
+- has been used successfully on two or more real jobs, or the user says it worked well, and
+- would help someone else at Avera (not just one person's habits), and
+- contains nothing personal or client-confidential that can't be generalised.
+
+Also promote whenever the user says "promote", "share with the team", "put it in the repo" or similar.
+
+To promote:
+1. Read the current personal skill (the user's synced skills folder or the saved copy).
+2. Generalise it: remove personal shortcuts, one-off client details and assumptions; keep what worked.
+3. Bring it up to the team conventions in section 3 below (brand, writing, tools, no secrets).
+4. Check it doesn't duplicate a team skill; merge into the existing one if it overlaps.
+5. Ship it through section 5 (branch, version bump, README, PR).
+6. Once merged, tell the user they can remove the personal copy so the two don't drift.
+
+## Team repo
+
+All team skills live in one place: the GitHub repo **AveraCo/avera-skills**, plugin `avera`, folder `plugins/avera/skills/<skill-name>/`. Staff get them by installing the `avera` plugin from that marketplace. Never save an Avera skill only to one person's account or a local folder; it must land in the repo.
 
 For the craft of writing a skill (structure, progressive disclosure, trigger descriptions, test prompts, evals), load the built-in `skill-creator` skill and follow it. This skill adds the Avera rules and the repo workflow on top.
 
 ## 1. Decide: new skill or update
 
-- Read the skill list in the repo first (`plugins/avera/skills/`). If an existing skill covers the job, update it instead of adding an overlapping one.
+- Check the user's personal skills and the team skill list in the repo first (`plugins/avera/skills/`). If an existing skill covers the job, update it instead of adding an overlapping one.
 - One skill per job. If a request mixes two jobs, propose two skills.
 
 ## 2. Gather the material
