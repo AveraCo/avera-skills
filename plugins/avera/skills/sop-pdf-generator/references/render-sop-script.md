@@ -1,4 +1,16 @@
-#!/usr/bin/env python3
+# render-sop.py
+
+Renders a branded Avera Co SOP from markdown to HTML/PDF.
+
+The plugin directory accepts only Markdown, text, JSON, YAML and images, so this script is stored here as a fenced block. Write it to a working file before running it:
+
+```bash
+sed -n '/^````python$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/sop-pdf-generator/references/render-sop-script.md > render-sop.py
+```
+
+Edit the copy if a value needs changing; never edit this reference for a one-off run.
+
+````python
 """
 SOP PDF Generator: branded Avera Co PDFs from markdown.
 
@@ -368,3 +380,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+````

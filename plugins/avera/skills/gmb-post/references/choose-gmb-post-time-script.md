@@ -1,4 +1,16 @@
-#!/usr/bin/env python3
+# choose-gmb-post-time.py
+
+Deterministic Australia/Melbourne posting-time picker for GMB posts.
+
+The plugin directory accepts only Markdown, text, JSON, YAML and images, so this script is stored here as a fenced block. Write it to a working file before running it:
+
+```bash
+sed -n '/^````python$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/gmb-post/references/choose-gmb-post-time-script.md > choose-gmb-post-time.py
+```
+
+Edit the copy if a value needs changing; never edit this reference for a one-off run.
+
+````python
 """Choose a deterministic Australia/Melbourne posting time for a GMB post."""
 from __future__ import annotations
 
@@ -72,3 +84,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+````

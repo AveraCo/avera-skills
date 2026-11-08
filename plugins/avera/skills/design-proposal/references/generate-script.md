@@ -1,4 +1,16 @@
-#!/usr/bin/env node
+# generate.js
+
+Generates the 3-direction HTML moodboard for a design proposal.
+
+The plugin directory accepts only Markdown, text, JSON, YAML and images, so this script is stored here as a fenced block. Write it to a working file before running it:
+
+```bash
+sed -n '/^````javascript$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/design-proposal/references/generate-script.md > generate.js
+```
+
+Edit the copy if a value needs changing; never edit this reference for a one-off run.
+
+````javascript
 /**
  * design-proposal: Generate a 3-direction HTML moodboard
  *
@@ -278,3 +290,4 @@ if (output) {
 } else {
   process.stdout.write(html);
 }
+````
