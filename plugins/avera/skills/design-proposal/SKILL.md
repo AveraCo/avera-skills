@@ -71,10 +71,11 @@ If no browser automation is available, list the 9 reference URLs with one line o
 
 ### Step 3: Build the proposal HTML
 
-Use the generator script:
+Use the generator script, stored in `references/generate-script.md`. Extract it, then run it:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/design-proposal/scripts/generate.js \
+sed -n '/^````javascript$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/design-proposal/references/generate-script.md > generate.js
+node generate.js \
   --topic "Client Name website refresh" \
   --prepared-by "Avera Co" \
   --client "Client Name" \
