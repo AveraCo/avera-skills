@@ -2,7 +2,7 @@
 name: content-brief-factory
 description: "Produces detailed, differentiated SEO content briefs, one keyword or a batch of up to 50, using live SERP data, competing page analysis and real customer language. Use when asked to create content briefs, brief me on a keyword, batch briefs for a content calendar, or \"what should we write about [topic]\"."
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # Content Brief Factory
@@ -47,6 +47,7 @@ For each target keyword decide:
 With DataForSEO, capture per keyword:
 
 - Top 10 ranking URLs.
+- Real competitors: drop results that are not a business like ours (Wikipedia, Reddit, YouTube, Facebook, Pinterest, government sites, job boards, SEO tool pages, news aggregators and directories such as Yellow Pages, hipages or Oneflare). Note them as SERP context, but do not copy their structure. If fewer than three real competitors remain, widen to partial-match keywords and say the field is thin.
 - SERP features present: featured snippet, People Also Ask, local pack, video, images, AI overview.
 - Featured snippet holder and its format.
 - Top 5 People Also Ask questions.
@@ -57,7 +58,7 @@ Without DataForSEO, use web search, note the top results, and infer obvious feat
 
 ### 2B: Competing pages
 
-Fetch the top 3 to 5 ranking pages. For each note:
+Fetch the top 3 to 5 real competitor pages. For each note:
 
 - Word count.
 - Structure: H1, H2 outline, flow.
@@ -66,6 +67,12 @@ Fetch the top 3 to 5 ranking pages. For each note:
 - Freshness: last updated.
 - Depth: thin overview or full resource.
 - Missing topics: what they skipped.
+- Score out of 40: Depth, Formatting, SEO (title, H1, headings, schema) and UX (speed, layout, clear CTA), each out of 10. The scores show where the bar sits and which page to beat first.
+
+Group what you find into three gap types:
+- **Topic gaps:** subtopics the competitors skip entirely.
+- **Depth gaps:** covered, but thinly.
+- **Quality gaps:** outdated, generic, no real photos or local proof, poor formatting.
 
 ### 2C: Customer language
 
@@ -80,6 +87,17 @@ Use web search to find Reddit threads, forums, Google reviews and Q&A pages on t
 Quote only what you actually read. Never invent a quote.
 
 ## Phase 3: Write the brief
+
+Rules for every brief:
+
+- **Site relevance:** every heading, keyword and FAQ must be something this business can credibly deliver. Do not copy a competitor's section about a service the site does not offer. Check the sitemap and the company brain.
+- **Hub coverage:** for a hub or "our services" page, include every relevant service or child page that exists on the site, each with an internal link. Do not invent services that do not exist.
+- **Update briefs:** for an existing page, mark each section **Keep**, **Strengthen** or **Add**. Do not recommend a full rewrite when targeted fixes will win.
+- **Per-section guidance:** each H2 gets a word count, a format (paragraph, list, table, steps), which keyword or variation belongs in the heading, and an "FS target" marker where a featured snippet is up for grabs.
+- **Keyword placement:** primary keyword in the title (near the front), H1, URL slug, meta description and first 100 words. It does not need to be in every heading. No density targets.
+- **Meta lengths:** title 50 to 60 characters, meta description 140 to 155 characters (Google trims longer ones).
+- **Information gain:** name the specific new value the page adds that no ranking page has: real job photos, local proof, owner experience, original data. "More detail" or "better formatting" does not count.
+- Never mention frameworks or tool names in the brief itself. Write for a business owner or writer.
 
 Use the template in `references/brief-template.md`. Every brief needs a differentiation angle backed by evidence, a full outline with H2s, title options, a meta description, an internal linking plan and a competitive checklist.
 

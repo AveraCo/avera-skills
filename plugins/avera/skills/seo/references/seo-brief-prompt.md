@@ -59,10 +59,10 @@ What makes this better than the current top 10?
 
 PHASE 6: ON-PAGE CHECKLIST
 Meta title (50-60 characters): keyword, a reason to click. Three options.
-Meta description (150-160 characters): keyword, benefit, CTA. Three options.
+Meta description (140-155 characters, Google trims longer ones): keyword, benefit, CTA. Three options.
 URL slug: [short, readable]
 Images: number needed, alt text approach, featured image concept (real photo preferred).
-Schema: Article, Service, LocalBusiness, FAQPage, HowTo as relevant.
+Schema: Article, Service, LocalBusiness as relevant. No HowTo (retired). FAQPage earns no rich result; add it only if useful. See `schema-guide.md`.
 
 PHASE 7: CONTENT REQUIREMENTS
 Target word count: [from SERP analysis]

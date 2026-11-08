@@ -1,8 +1,8 @@
 ---
 name: seo
-description: "Runs SEO analysis and writes SEO content briefs for Avera Co or client sites using DataForSEO data, with GEO (AI search) checks. Use when asked for keyword research, an SEO brief, ranking analysis, page optimisation, traffic insights, local SEO, or \"why aren't we ranking\"."
+description: "Runs SEO analysis and writes SEO content briefs for Avera Co or client sites using DataForSEO data, with GEO (AI search) and schema checks. Use when asked for keyword research, an SEO brief, ranking analysis, page optimisation, traffic insights, local SEO, schema markup, AI search visibility, or \"why aren't we ranking\". For a full audit of a business's website, GBP and social, use client-audit."
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # SEO
@@ -49,23 +49,23 @@ When the user wants the page written, hand the brief to the `seo-content-writer`
 
 ## GEO: Generative Engine Optimisation
 
-AI search (ChatGPT, Perplexity, Claude, Google AI overviews) now answers many queries before anyone clicks. Treat GEO as a parallel priority to classic SEO. The DataForSEO connector includes AI optimisation tools (LLM mentions, ChatGPT results) that show whether a brand is cited.
-
-| Signal | Action |
-|--------|--------|
-| Quotable content | Short, factual, citable sentences. AI pulls these verbatim. |
-| Earned mentions | Get the business mentioned on other sites. AI trusts cited sources. |
-| Schema | LocalBusiness, Service, FAQPage, HowTo. |
-| Direct answers | State facts plainly. Use only verified facts; never invent prices or claims. |
-| Clear structure | Headings and short sections an AI can summarise in two sentences. |
+AI search (Google AI Overviews and AI Mode, ChatGPT, Perplexity, Claude) now answers many queries before anyone clicks. Google's position is that optimising for AI search is still SEO, so treat GEO as SEO basics applied to AI answers. The DataForSEO connector includes AI optimisation tools (LLM mentions, ChatGPT results) that show whether a brand is cited.
 
 GEO checklist (add to every brief):
 
-- [ ] At least three directly quotable, factual sentences.
-- [ ] LocalBusiness schema on the site.
-- [ ] Common questions answered in the first 100 words.
-- [ ] Other sites mention or link to the business.
+- [ ] A direct answer in the first 40 to 60 words of the page and of each key section.
+- [ ] At least three self-contained, factual sentences an AI could quote alone.
+- [ ] Question-style H2s that match how people search.
+- [ ] Named business and real people, with credentials, and visible updated dates.
+- [ ] Key content in the server-rendered HTML, and AI search crawlers allowed in robots.txt.
+- [ ] LocalBusiness schema (correct subtype) with `sameAs` links to GBP and socials.
 - [ ] An AI could summarise the page accurately in two sentences.
+
+For a GEO check on a page or site (crawler access, citability score, llms.txt, off-site mentions), follow `references/geo-checks.md`. Never pitch llms.txt as a ranking lever, and never promise AI citations.
+
+## Schema
+
+For detecting, validating or writing structured data, follow `references/schema-guide.md`. It lists which types still earn rich results, which are retired (HowTo, and FAQ rich results for general sites), LocalBusiness subtypes for trades and service businesses, and Australian JSON-LD templates.
 
 Write for people, structure for AI.
 

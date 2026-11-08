@@ -13,7 +13,7 @@ Avera Co's house skills for Claude, packaged as one plugin (`avera`) inside a pl
 | Group | Skills |
 |---|---|
 | Brand & meta | avera-brand (palette, type, logo, voice; tokens in references/), avera-company-brain (default shared memory: what to save, how, and what never to store), avera-skill-authoring (capturing workflows as personal skills and promoting proven ones into this repo) |
-| Content & marketing | monthly-content-calendar, facebook-post-creation, gmb-post, content-brief-factory, content-research, content-asset-creator, seo, seo-content-writer, google-reviews, stop-slop, unslop-writing |
+| Content & marketing | monthly-content-calendar, facebook-post-creation, gmb-post, content-brief-factory, content-research, content-asset-creator, client-audit (website, GBP and social audit with scored report), seo, seo-content-writer, google-reviews, stop-slop, unslop-writing |
 | Business ops | design-proposal, lead-intake, sop-pdf-generator, invoice-ninja-designs, invoice-ninja-knowledge (official docs online), servicem8-knowledge (official docs online) |
 | Review & quality | output-review, proof-of-work-verifier, task-review, userinterface-wiki, people-lookup, people-updates |
 
@@ -21,7 +21,7 @@ Skills that need company context use the **Company brain** connector; others use
 
 ## Updating
 
-Edit a skill, bump `version` in `plugins/avera/.claude-plugin/plugin.json`, and push. Origin: adapted on 2026-11-07 from `Avera-Co/averaco-agent-platform` `skills/global/` (commit 5d8bc38) when the Hermes agents were retired.
+Edit a skill, bump `version` in `plugins/avera/.claude-plugin/plugin.json`, and push. Some SEO and audit checks are adapted from claude-seo (MIT); see THIRD_PARTY_NOTICES.md. Origin: adapted on 2026-11-07 from `Avera-Co/averaco-agent-platform` `skills/global/` (commit 5d8bc38) when the Hermes agents were retired.
 
 ## Rules for skills in this repo
 

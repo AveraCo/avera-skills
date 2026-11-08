@@ -1,6 +1,6 @@
 {
   "name": "avera",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Avera Co's internal house skills for staff: brand, content and marketing, business operations, and review checks.",
   "author": {
     "name": "Avera Co"
@@ -11,6 +11,7 @@
     "avera",
     "marketing",
     "content",
+    "audit",
     "invoice-ninja",
     "servicem8",
     "review"
