@@ -1,6 +1,6 @@
 ---
 name: gmb-post
-description: Writes Avera Co Google Business Profile posts with a CTA button, image choice and posting time, ready for a human to publish. Use when asked for a GMB post, GBP post, Google Business post, Google My Business update, Google listing post, or adapting Facebook copy for Google.
+description: "Writes Avera Co Google Business Profile posts with a CTA button, image choice and posting time, ready for a human to publish. Use when asked for a GMB post, GBP post, Google Business post, Google My Business update, Google listing post, or adapting Facebook copy for Google."
 metadata:
   version: 2.0.0
 ---
@@ -62,10 +62,11 @@ Search Google Drive or SharePoint for candidates if those connectors are availab
 
 ## Timing
 
-Use the calendar's time when it has one. Otherwise run:
+Use the calendar's time when it has one. Otherwise extract the helper (see `references/choose-gmb-post-time-script.md`) and run it:
 
 ```bash
-python3 ${CLAUDE_PLUGIN_ROOT}/skills/gmb-post/scripts/choose-gmb-post-time.py --date YYYY-MM-DD --post-type update
+sed -n '/^````python$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/gmb-post/references/choose-gmb-post-time-script.md > choose-gmb-post-time.py
+python3 choose-gmb-post-time.py --date YYYY-MM-DD --post-type update
 ```
 
 Add `--json` for structured output. The heuristic it applies:
@@ -113,4 +114,4 @@ Gemma, approve this copy, image and time?
 ## References
 
 - Image selection and naming: `references/image-selection.md`
-- Timing helper: `${CLAUDE_PLUGIN_ROOT}/skills/gmb-post/scripts/choose-gmb-post-time.py`
+- Timing helper: `references/choose-gmb-post-time-script.md`

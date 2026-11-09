@@ -1,8 +1,8 @@
 ---
 name: seo-content-writer
-description: Writes a complete SEO page or article from a brief or keyword through a fixed pipeline (draft, quality gate, unslop, technical SEO package). Use when asked to write a page for a keyword, draft content from a brief, write a service page, blog post, landing page or glossary entry for SEO.
+description: "Writes a complete SEO page or article from a brief or keyword through a fixed pipeline (draft, quality gate, unslop, technical SEO package). Use when asked to write a page for a keyword, draft content from a brief, write a service page, blog post, landing page or glossary entry for SEO."
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # SEO Content Writer
@@ -43,7 +43,7 @@ Run all ten checks. Fix any failure before moving on.
 4. FAQ section with 3 to 5 questions.
 5. Readability around grade 6 to 8.
 6. Keyword in the title, H1, first paragraph and at least two H2s.
-7. Meta title 50 to 60 characters, meta description 150 to 160 characters.
+7. Meta title 50 to 60 characters, meta description 140 to 155 characters.
 8. Alt text suggested for every image.
 9. Zero AI slop patterns.
 10. Schema types identified.
@@ -56,7 +56,7 @@ Run the `stop-slop` skill over the draft. Remove anything left, including: "In t
 
 Produce:
 
-- JSON-LD schema. Choose from Article, FAQPage, Service, LocalBusiness. Use only real business details (name, address, phone, URL) from the company brain or the user. Leave placeholders for anything unknown.
+- JSON-LD schema. Choose from Article, Service, LocalBusiness, using the schema guide in the `seo` skill (`references/schema-guide.md`) for the subtype and template. Add FAQPage only if useful; it no longer earns a rich result. Never HowTo. Use only real business details (name, address, phone, URL) from the company brain or the user. Leave placeholders for anything unknown.
 - Meta tags: title, description, og:title, og:description, og:image placeholder.
 - Canonical URL.
 - Internal link suggestions with anchor text, if not already in the copy.

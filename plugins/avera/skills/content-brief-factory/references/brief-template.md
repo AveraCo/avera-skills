@@ -19,11 +19,19 @@
 ## Search Landscape
 
 ### What's ranking
-| # | Page | Domain | Type | Words | Strengths | Weaknesses |
-|---|------|--------|------|-------|-----------|------------|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
+| # | Page | Domain | Type | Words | Score /40 | Strengths | Main gap |
+|---|------|--------|------|-------|-----------|-----------|----------|
+| 1 | | | | | | | |
+| 2 | | | | | | | |
+| 3 | | | | | | | |
+
+Score = Depth + Formatting + SEO + UX, each out of 10.
+Non-competitors in the top 10 (directories, Reddit, etc.): [list, for context only]
+
+### Gaps
+- Topic gaps: [subtopics nobody covers]
+- Depth gaps: [covered but thin]
+- Quality gaps: [outdated, generic, no local proof]
 
 ### SERP features present
 - Featured snippet: [yes/no, holder and format]
@@ -41,11 +49,13 @@
 
 ---
 
-## Differentiation Angle
+## Differentiation Angle and Information Gain
 
 The gap: [what all ranking pages miss or do poorly]
 
 Our angle: [how to approach it differently, from customer language, positioning or real local proof]
+
+Information gain: [the specific thing this page has that no ranking page does: real job photos, owner experience, local data, a worked example]
 
 Customer voice evidence:
 > "[quote]" ([source URL])
@@ -55,24 +65,33 @@ Customer voice evidence:
 
 ## Recommended Outline
 
-### Title options
+### Title options (50-60 characters, keyword near the front)
 1. [search-focused]
 2. [curiosity-driven]
 3. [outcome-focused]
 
 ### Meta description
-[150-160 characters, includes keyword, clear value]
+[140-155 characters, includes keyword, clear value, ends with a call to action]
+
+### URL slug
+/[slug]
 
 ### Structure
 
 H1: [exact H1]
 
+For update briefs, start each H2 with [Keep], [Strengthen] or [Add].
+Mark featured snippet opportunities with "FS target" and the format to win it (40-60 word answer, list or table).
+
 H2: [hook / problem]
+- Keyword: [which keyword or variation in this heading, or none]
 - Cover: [guidance]
 - Length: [~X words]
+- Format: [paragraph / list / table / steps]
 - Use: [customer pain quote as hook]
 
 H2: [core content]
+- Keyword: [secondary keyword]
 - Cover: [guidance]
 - Length: [~X words]
 - Use: [table / steps / framework]
@@ -105,7 +124,7 @@ H2: [next step / CTA]
 ## Content Requirements
 - [ ] At least [N] real examples, photos or screenshots
 - [ ] Customer phrases to use: "[phrases]"
-- [ ] Structured data: [FAQPage / HowTo / Service / LocalBusiness]
+- [ ] Structured data: [Service / LocalBusiness / Article] (no HowTo; FAQPage only if useful, it earns no rich result)
 - [ ] Last-updated date on the page
 - [ ] Readability: [grade 6-8]
 

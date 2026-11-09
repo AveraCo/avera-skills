@@ -1,6 +1,6 @@
 ---
 name: people-lookup
-description: Looks up people and clients in Avera Co's Company brain: contacts, roles, client background, projects and history. Use when asked "who is X", "what do we know about X", "what's X's email", "remind me about this client" or before a meeting or call with someone.
+description: "Looks up people and clients in Avera Co's Company brain: contacts, roles, client background, projects and history. Use when asked \"who is X\", \"what do we know about X\", \"what's X's email\", \"remind me about this client\" or before a meeting or call with someone."
 metadata:
   version: 2.0.0
 ---

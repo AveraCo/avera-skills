@@ -1,6 +1,6 @@
 ---
 name: stop-slop
-description: Removes predictable AI writing patterns from prose and scores drafts for directness, rhythm and authenticity. Use when asked to de-slop, make copy sound human, edit or review a draft for AI tells, or as a final pass on any Avera Co copy.
+description: "Removes predictable AI writing patterns from prose and scores drafts for directness, rhythm and authenticity. Use when asked to de-slop, make copy sound human, edit or review a draft for AI tells, or as a final pass on any Avera Co copy."
 metadata:
   author: Hardik Pandya (https://hvpandya.com)
 ---

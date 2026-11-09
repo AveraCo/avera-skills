@@ -1,6 +1,6 @@
 ---
 name: people-updates
-description: Captures and updates information about people and clients in Avera Co's Company brain without creating duplicates. Use when the user mentions someone new, shares new details about a contact or client, or says "remember this about X", "update X's details" or "add this client".
+description: "Captures and updates information about people and clients in Avera Co's Company brain without creating duplicates. Use when the user mentions someone new, shares new details about a contact or client, or says \"remember this about X\", \"update X's details\" or \"add this client\"."
 metadata:
   version: 2.0.0
 ---

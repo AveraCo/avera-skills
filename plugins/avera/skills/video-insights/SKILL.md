@@ -2,7 +2,7 @@
 name: video-insights
 description: Turns a video link into takeaways. Downloads it (Facebook, Instagram, TikTok, YouTube, LinkedIn, X or a file), transcribes the audio, reads keyframes, then writes tips that fit the video type. Use when someone shares a video or reel and asks for its ideas, tips, a breakdown or a teardown.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Video Insights
@@ -17,8 +17,11 @@ Video link → download → analyse audio and visuals → output tips. The scrip
 
 ## Step 1: Extract
 
+The script is stored as Markdown (the plugin directory only takes text files). Write it out, then run it:
+
 ```bash
-bash "${CLAUDE_PLUGIN_ROOT}/skills/video-insights/scripts/video-insights.sh" "<url-or-file>" "<output-dir>"
+sed -n '/^````bash$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/video-insights/references/extract-script.md > video-insights.sh
+bash video-insights.sh "<url-or-file>" "<output-dir>"
 ```
 
 Put the output dir in a scratch or temp location, never inside a repository. The output contains:
@@ -34,6 +37,8 @@ Put the output dir in a scratch or temp location, never inside a repository. The
 Tuning: `WHISPER_MODEL=small` gives better accuracy on accents or jargon (466 MB). `WHISPER_LANG=en` forces a language. `SHEET_EVERY=5` sets the seconds between sheet frames.
 
 If the download fails, as private posts or login walls can: a public Facebook reel can be opened in a browser, with the `browser_native_hd_url` value read from the page HTML and downloaded with curl. Then run the script on the local file. Never sign in to a platform on the user's behalf.
+
+**In a cloud session** (claude.ai, Claude Code on the web), Facebook and Instagram usually refuse the download outright, and getting around a bot check is not allowed. Don't retry or look for workarounds. Run the script on the user's own computer if this session can reach it, or ask the user to paste the caption or a line or two on the tips, and work from that. Say plainly that you couldn't open the video.
 
 ## Step 2: Analyse
 

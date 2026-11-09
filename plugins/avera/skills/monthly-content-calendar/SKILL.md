@@ -1,6 +1,6 @@
 ---
 name: monthly-content-calendar
-description: Plans a full monthly Avera Co content calendar across Facebook, community groups, Google Business Profile and client emails, then turns the approved plan into a task list. Use when asked for a monthly content calendar, content plan for a month, campaign month plan, or monthly FB/GMB/email schedule.
+description: "Plans a full monthly Avera Co content calendar across Facebook, community groups, Google Business Profile and client emails, then turns the approved plan into a task list. Use when asked for a monthly content calendar, content plan for a month, campaign month plan, or monthly FB/GMB/email schedule."
 metadata:
   version: 2.0.0
 ---

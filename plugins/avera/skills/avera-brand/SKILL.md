@@ -1,13 +1,13 @@
 ---
 name: avera-brand
-description: Avera Co's brand identity and design tokens (black and green palette, Poppins/Maitree/Oxygen type, logo rules, voice). Use whenever making anything branded for Avera Co: documents, proposals, PDFs, invoices, social graphics, websites, slides, or when asked "what are our brand colours/fonts".
+description: "Avera Co's brand identity and design tokens (black and green palette, Poppins/Maitree/Oxygen type, logo rules, voice). Use whenever making anything branded for Avera Co: documents, proposals, PDFs, invoices, social graphics, websites, slides, or when asked \"what are our brand colours/fonts\"."
 ---
 
 # Avera Co brand
 
 Avera Co (averaco.com.au) is the business brand. Technology on Demand is the parent company; "Tech on Demand" was the old trading brand and its blue/white palette, Playfair/Inter fonts and residential-tech positioning are **retired**. Never use them for Avera work.
 
-The full guides live on Google Drive in **Avera Co / 01 Brand** (Brand Identity Guide V1.0 FINAL, Design System, logo SVGs, webfonts, tokens). Search the company brain for "Avera brand" for history and decisions. Exact tokens are in `references/avera-tokens-v1.0.css`.
+The full guides live on Google Drive in **Avera Co / 01 Brand** (Brand Identity Guide V1.0 FINAL, Design System, logo SVGs, webfonts, tokens). Search the company brain for "Avera brand" for history and decisions. Exact tokens are in `references/avera-tokens-v1.0.md`.
 
 ## Palette
 

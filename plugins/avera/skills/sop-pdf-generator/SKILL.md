@@ -1,6 +1,6 @@
 ---
 name: sop-pdf-generator
-description: Converts a markdown Standard Operating Procedure into a branded Avera Co PDF with a dark cover page, accent-colour headings, styled tables and note boxes. Use for "brand this SOP", "SOP to PDF", "make a branded SOP", "create a PDF SOP for [person]" or "turn this markdown into a PDF".
+description: "Converts a markdown Standard Operating Procedure into a branded Avera Co PDF with a dark cover page, accent-colour headings, styled tables and note boxes. Use for \"brand this SOP\", \"SOP to PDF\", \"make a branded SOP\", \"create a PDF SOP for [person]\" or \"turn this markdown into a PDF\"."
 ---
 
 # SOP PDF Generator
@@ -19,7 +19,7 @@ Turn a markdown SOP into a branded Avera Co PDF ready to hand to staff or client
 
 ## Brand values
 
-The script uses the official Avera Co tokens (see the `avera-brand` skill): Onyx `#0F0F0F` cover and table headers, Avera Green `#01452C` for labels, links and rules, White `#F0F0F0` / `#FEFEFE` surfaces, Silver `#D6D6D6` rules, muted text `#636363`, Poppins headings and Oxygen body. They sit in one config block at the top of `scripts/render-sop.py`, labelled **Avera brand values: confirm against the Avera brand guide**.
+The script uses the official Avera Co tokens (see the `avera-brand` skill): Onyx `#0F0F0F` cover and table headers, Avera Green `#01452C` for labels, links and rules, White `#F0F0F0` / `#FEFEFE` surfaces, Silver `#D6D6D6` rules, muted text `#636363`, Poppins headings and Oxygen body. They sit in one config block at the top of the script in `references/render-sop-script.md`, labelled **Avera brand values: confirm against the Avera brand guide**.
 
 - If the tokens change, update that block or pass `--brand-json brand.json` with the keys `accent`, `dark`, `light`, `rule`, `white`, `font_heading`, `font_accent`, `font_body`.
 - Green is for accents only. Never use it as a page, section or cover fill.
@@ -45,9 +45,10 @@ The script uses the official Avera Co tokens (see the `avera-brand` skill): Onyx
    category: Operations
    ---
    ```
-4. **Render**:
+4. **Render**: extract the script from `references/render-sop-script.md`, then run it:
    ```bash
-   python3 ${CLAUDE_PLUGIN_ROOT}/skills/sop-pdf-generator/scripts/render-sop.py \
+   sed -n '/^````python$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/sop-pdf-generator/references/render-sop-script.md > render-sop.py
+   python3 render-sop.py \
      input.md output.pdf \
      --title "SOP Title" --owner "Person Name" --category "Operations"
    ```
@@ -62,7 +63,7 @@ Edit the SOP text in the user's voice: short, plain, imperative steps, no em das
 Use `--html-only` to write the branded HTML instead of a PDF:
 
 ```bash
-python3 ${CLAUDE_PLUGIN_ROOT}/skills/sop-pdf-generator/scripts/render-sop.py input.md output.html --html-only
+python3 render-sop.py input.md output.html --html-only
 ```
 
 Then print to PDF from any browser (A4, backgrounds on, no margins), or publish it as an artifact for review.
@@ -70,7 +71,7 @@ Then print to PDF from any browser (A4, backgrounds on, no margins), or publish 
 ## Prerequisites
 
 - Python 3.10+
-- For PDF: `pip install playwright && playwright install chromium`
+- For PDF: Python with Playwright and Chromium already available. If they are missing, tell the user and produce the HTML version instead; do not install software without their go-ahead.
 - Internet access at render time (fonts load from Google Fonts)
 
 ## Troubleshooting

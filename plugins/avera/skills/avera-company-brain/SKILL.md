@@ -1,6 +1,6 @@
 ---
 name: avera-company-brain
-description: Makes the Avera company brain (Company brain connector) the default place to save and look up work knowledge. Use whenever work facts come up worth keeping or needed: clients, decisions, pricing, processes, meeting notes, posts, "remember this", "note that", "what did we decide", "what do we charge".
+description: "Makes the Avera company brain (Company brain connector) the default place to save and look up work knowledge. Use whenever work facts come up worth keeping or needed: clients, decisions, pricing, processes, meeting notes, posts, \"remember this\", \"note that\", \"what did we decide\", \"what do we charge\"."
 ---
 
 # Avera company brain

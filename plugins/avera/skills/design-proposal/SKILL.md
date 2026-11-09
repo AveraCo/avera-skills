@@ -1,6 +1,6 @@
 ---
 name: design-proposal
-description: Builds website design proposals (3 directions with palettes, fonts and reference screenshots) and standalone HTML/CSS sections for review. Use for "design inspo", "moodboard", "design directions", "site refresh", "design this section", "hero section" or "show me some design options".
+description: "Builds website design proposals (3 directions with palettes, fonts and reference screenshots) and standalone HTML/CSS sections for review. Use for \"design inspo\", \"moodboard\", \"design directions\", \"site refresh\", \"design this section\", \"hero section\" or \"show me some design options\"."
 ---
 
 # Design Proposal
@@ -63,7 +63,7 @@ Curation rules:
 
 ### Step 2: Capture screenshots
 
-If Python and Playwright are available (Claude Code, or a code environment with `pip install playwright && playwright install chromium`), use the capture script pattern in `references/screenshot-capture.md`. Save to a local `screenshots/` folder in the working directory as `d1r1-desktop.png`, `d1r1-mobile.png` and so on.
+If Python and Playwright are already available, use the capture script pattern in `references/screenshot-capture.md`. Save to a local `screenshots/` folder in the working directory as `d1r1-desktop.png`, `d1r1-mobile.png` and so on.
 
 Check every file: anything under 10KB is probably a blank or error page. Recapture or swap the site.
 
@@ -71,10 +71,11 @@ If no browser automation is available, list the 9 reference URLs with one line o
 
 ### Step 3: Build the proposal HTML
 
-Use the generator script:
+Use the generator script, stored in `references/generate-script.md`. Extract it, then run it:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/design-proposal/scripts/generate.js \
+sed -n '/^````javascript$/,/^````$/{//!p}' ${CLAUDE_PLUGIN_ROOT}/skills/design-proposal/references/generate-script.md > generate.js
+node generate.js \
   --topic "Client Name website refresh" \
   --prepared-by "Avera Co" \
   --client "Client Name" \

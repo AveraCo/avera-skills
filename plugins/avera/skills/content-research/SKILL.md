@@ -1,6 +1,6 @@
 ---
 name: content-research
-description: Researches high-performing social posts in Avera Co's niches, extracts the hooks that made them work, and turns each into a reusable template with an Avera angle. Use when asked for content research, viral content, hook research, a swipefile, top posts in a niche, or content ideas from what is working.
+description: "Researches high-performing social posts in Avera Co's niches, extracts the hooks that made them work, and turns each into a reusable template with an Avera angle. Use when asked for content research, viral content, hook research, a swipefile, top posts in a niche, or content ideas from what is working."
 metadata:
   version: 2.0.0
 ---
