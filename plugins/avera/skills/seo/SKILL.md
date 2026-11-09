@@ -2,12 +2,24 @@
 name: seo
 description: "Runs SEO analysis and writes SEO content briefs for Avera Co or client sites using DataForSEO data, with GEO (AI search) and schema checks. Use when asked for keyword research, an SEO brief, ranking analysis, page optimisation, traffic insights, local SEO, schema markup, AI search visibility, or \"why aren't we ranking\". For a full audit of a business's website, GBP and social, use client-audit."
 metadata:
-  version: 2.1.0
+  version: 2.2.0
 ---
 
 # SEO
 
 Use this skill for SEO tasks on averaco.com.au or a client site. Ground every recommendation in real data before writing anything.
+
+## The SEO loop
+
+Every keyword, page and post goes through the same five steps. Follow `references/seo-loop.md` for the detail.
+
+1. **Keywords:** search demand, low competition and business potential, all three.
+2. **Top 10 first:** study every result on page one (who ranks, authority, depth, structure) before writing, then do it better.
+3. **Search Console gaps:** monthly, find striking-distance queries (positions 8 to 20), missing topics, low CTR and cannibalisation, then add them to the right pages.
+4. **Helpful content:** solve a real customer problem with real detail and cited sources.
+5. **Internal links:** link related pages with descriptive anchor text, never "read more" or "click here".
+
+The steps below are how to run steps 1 to 3 with data and turn them into briefs.
 
 ## Step 1: Pull real data
 
