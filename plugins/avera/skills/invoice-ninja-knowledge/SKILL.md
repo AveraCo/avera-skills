@@ -21,7 +21,7 @@ Useful sections: Advanced Settings (Invoice Design, Email Settings, Templates & 
 
 ## Account-specific questions
 
-For live facts (a client's balance, a real invoice, current settings) there is no connector. Guide the user to the right screen in their Invoice Ninja web UI, or read it through browser tools if available and the user is signed in. Never ask for their password or API token.
+For live data (prices, a client's balance, a real invoice or quote), use the Avera Billing connector through the `avera-business-systems` skill. For account settings it doesn't expose, guide the user to the right screen in their Invoice Ninja web UI, or read it through browser tools if available and the user is signed in. Never ask for their password or API token.
 
 Sending invoices, charging payments, deleting records and changing account configuration are the user's decisions. A documented API endpoint doesn't mean you should call it.
 
