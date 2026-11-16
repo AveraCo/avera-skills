@@ -14,10 +14,10 @@ Avera Co's house skills for Claude, packaged as one plugin (`avera`) inside a pl
 |---|---|
 | Brand & meta | avera-brand (palette, type, logo, voice; tokens in references/), avera-company-brain (default shared memory: what to save, how, and what never to store), avera-skill-authoring (capturing workflows as personal skills and promoting proven ones into this repo) |
 | Content & marketing | monthly-content-calendar, facebook-post-creation, gmb-post, content-brief-factory, content-research, content-asset-creator, client-audit (website, GBP and social audit with scored report), seo, seo-content-writer, google-reviews, video-insights (video link to tips), stop-slop, unslop-writing |
-| Business ops | design-proposal, lead-intake, sop-pdf-generator, invoice-ninja-designs, invoice-ninja-knowledge (official docs online), servicem8-knowledge (official docs online) |
+| Business ops | avera-business-systems (live prices, billing, domains and devices via the Avera MCP connectors), design-proposal, lead-intake, sop-pdf-generator, invoice-ninja-designs, invoice-ninja-knowledge (official docs online), servicem8-knowledge (official docs online) |
 | Review & quality | output-review, proof-of-work-verifier, task-review, userinterface-wiki, people-lookup, people-updates |
 
-Skills that need company context use the **Company brain** connector; others use Google Drive, Microsoft 365 and DataForSEO when connected. Nothing posts to Facebook, Google Business Profile, Invoice Ninja or ServiceM8 by itself: skills draft, and a person publishes or Claude drives the web UI through a browser.
+Skills that need company context use the **Company brain** connector; others use Google Drive, Microsoft 365 and DataForSEO when connected. The Avera Billing, Domains and RMM connectors (repo AveraCo/avera-mcp) are read-only. Nothing posts to Facebook, Google Business Profile, Invoice Ninja or ServiceM8 by itself: skills draft, and a person publishes or Claude drives the web UI through a browser.
 
 ## Updating
 
