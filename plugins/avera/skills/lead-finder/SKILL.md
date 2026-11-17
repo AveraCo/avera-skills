@@ -68,7 +68,7 @@ Verify everything you state. Automated page summaries can invent details; if a f
 Once per run, look up the Outreach pipeline and its stage ids with `get-pipelines`, and the opportunity custom field ids with `get-custom-fields` (query `model: opportunity`). Match both by name; never hard-code ids. Pass custom fields as `{"id": ..., "fieldValue": ...}`: GHL silently ignores fields passed by `key`. After the first opportunity, read it back (`search-opportunity` with `q`) to confirm the fields stuck.
 
 For each lead:
-1. `create-contact`: business name as companyName, owner first/last name (Confirmed or Likely only), email, phone, website, tags `outreach`, `lead-finder`, `cold-outreach`, source `Lead finder: [service] [suburb]`.
+1. `create-contact`: business name as companyName, owner first/last name (Confirmed or Likely only), email, phone, website, tags `outreach`, `lead-finder`, `cold-outreach`, source `Lead finder: [service] [suburb]`, and the contact custom field **Next step** (look up its id with `get-custom-fields`, model contact) set to one plain line: `Send search-check email, variant [X] ([hook])` for email leads, `Call [name]: [hook]` for call-only leads. Every lead must leave the run with a Next step.
 2. `create-note` on the contact, one note:
    ```
    Lead finder ([service] [suburb], [date])
