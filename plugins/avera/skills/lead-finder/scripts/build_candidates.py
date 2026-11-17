@@ -3,7 +3,14 @@
 
 Usage:
   python3 build_candidates.py --lat -38.331 --lng 144.326 --radius 12 \
-      --max-reviews 30 --out candidates.csv  RESULT_FILE [RESULT_FILE ...]
+      --top3 "Elite Plumbing:73;MJ Pro Plumbing:114;Tomlinson Plumbing:109" \
+      --out candidates.csv  RESULT_FILE [RESULT_FILE ...]
+
+With --top3, the review ceiling is the highest top-3 count (anyone with fewer
+reviews than the leader is still beatable) and the top-3 businesses themselves
+are dropped. Rows with at least as many reviews as the #3 are flagged
+"beats-a-top3" (good for email variant C). Without --top3, --max-reviews
+(default 30) is the ceiling.
 
 RESULT_FILE is a saved tool result from business_data_business_listings_search
 (the persisted JSON file, or plain JSON of the API response). Optional extra
@@ -88,9 +95,19 @@ def main():
     ap.add_argument("--lng", type=float, required=True)
     ap.add_argument("--radius", type=float, default=12.0)
     ap.add_argument("--max-reviews", type=int, default=30)
+    ap.add_argument("--top3", help='"Name:count;Name:count;Name:count" from the Maps top 3')
     ap.add_argument("--extra", help="CSV of extra rows from Google local results")
     ap.add_argument("--out", default="candidates.csv")
     a = ap.parse_args()
+
+    top3 = []
+    if a.top3:
+        for part in a.top3.split(";"):
+            if ":" in part:
+                name, count = part.rsplit(":", 1)
+                top3.append((norm_name(name), int(count)))
+    ceiling = max(c for _, c in top3) if top3 else a.max_reviews
+    third = min(c for _, c in top3) if top3 else None
 
     rows = []
     for path in a.files:
@@ -107,6 +124,9 @@ def main():
             lat, lng = it.get("latitude"), it.get("longitude")
             dist = round(km(a.lat, a.lng, lat, lng), 1) if lat is not None and lng is not None else None
             url = it.get("url") or ""
+            status = ((it.get("work_time") or {}).get("work_hours") or {}).get("current_status")
+            if status == "closed_forever":
+                continue
             rows.append({
                 "name": it.get("title") or "",
                 "category": it.get("category") or "",
@@ -146,22 +166,25 @@ def main():
             seen_name.add(n)
         if r["distance_km"] is not None and r["distance_km"] > a.radius:
             continue
-        if r["reviews"] >= a.max_reviews:
+        if r["reviews"] >= ceiling:
             continue
+        if any(n and (n.startswith(t) or t.startswith(n)) for t, _ in top3):
+            continue
+        r["flag"] = "beats-a-top3" if third is not None and r["reviews"] >= third else ""
         out.append(r)
 
     out.sort(key=score)
     fields = ["name", "category", "suburb", "postcode", "distance_km", "phone", "website",
-              "website_kind", "reviews", "rating", "claimed", "cid", "source"]
+              "website_kind", "reviews", "rating", "claimed", "cid", "source", "flag"]
     with open(a.out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
         w.writerows(out)
 
-    print(f"{len(rows)} listings read, {len(out)} candidates written to {a.out}")
+    print(f"{len(rows)} listings read, review ceiling {ceiling}, {len(out)} candidates written to {a.out}")
     for r in out:
         print(f"- {r['name']} | {r['suburb']} {r['distance_km']}km | {r['reviews']} reviews | "
-              f"{r['website_kind']} | {r['phone'] or 'no phone'}")
+              f"{r['website_kind']} | {r['phone'] or 'no phone'} {r['flag']}")
 
 
 if __name__ == "__main__":
